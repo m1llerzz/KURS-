@@ -62,10 +62,10 @@ window.SERVICES = [
     "limit_per_operation": 100000,
     "delivery_minutes": 60,
     "incoming_fee": 0,
-    "checked_at": "2026-12-14T09:13:45+00:00",
+    "checked_at": "2026-12-24T20:21:24+00:00",
     "verified_by_receipt": false,
     "fee_unknown": false,
-    "nacenka_percent": 3.55,
+    "nacenka_percent": 3.79,
     "url": "https://yubor.ru/",
     "limit_min": 9000,
     "istochnik_uslovij": "yubor.ru, 16.08.2026"
@@ -83,10 +83,10 @@ window.SERVICES = [
     "limit_per_operation": 200000,
     "delivery_minutes": 60,
     "incoming_fee": 0,
-    "checked_at": "2026-12-14T09:13:45+00:00",
+    "checked_at": "2026-12-24T20:21:24+00:00",
     "verified_by_receipt": false,
     "fee_unknown": false,
-    "nacenka_percent": 3.55,
+    "nacenka_percent": 3.79,
     "url": "https://avosend.com/",
     "limit_v_sutki": 380000,
     "limit_v_mesyac": 1500000,
@@ -122,7 +122,7 @@ window.KARTY = [];
  * Флаг zapas заставляет приложение честно предупредить: без свежего
  * курса весь расчёт становится ориентировочным.
  */
-window.KURSY_ZAPAS = {"usd_uzs": 12185.77, "rub_uzs": 147.22, "date": "2026-12-13", "zapas": true};
+window.KURSY_ZAPAS = {"usd_uzs": 12106.23, "rub_uzs": 147.6, "date": "2026-12-25", "zapas": true};
 
 /**
  * Запасная история курса рубля за 30 дней (курсы ЦБ, замер 15.08.2026).
@@ -130,15 +130,14 @@ window.KURSY_ZAPAS = {"usd_uzs": 12185.77, "rub_uzs": 147.22, "date": "2026-12-1
  * главная ценность приложения, и терять его при сбое сети нельзя.
  */
 window.HISTORY_ZAPAS = [
-  { date: '2026-11-14', rub_uzs: 146.19 }, { date: '2026-11-17', rub_uzs: 145.54 },
-  { date: '2026-11-18', rub_uzs: 145.64 }, { date: '2026-11-19', rub_uzs: 145.62 },
-  { date: '2026-11-20', rub_uzs: 146.33 }, { date: '2026-11-21', rub_uzs: 146.56 },
-  { date: '2026-11-24', rub_uzs: 146.74 }, { date: '2026-11-25', rub_uzs: 146.24 },
-  { date: '2026-11-26', rub_uzs: 145.41 }, { date: '2026-11-27', rub_uzs: 146.02 },
-  { date: '2026-11-28', rub_uzs: 146.39 }, { date: '2026-12-01', rub_uzs: 146.16 },
-  { date: '2026-12-02', rub_uzs: 145.12 }, { date: '2026-12-03', rub_uzs: 145.29 },
-  { date: '2026-12-04', rub_uzs: 145.76 }, { date: '2026-12-05', rub_uzs: 145.55 },
-  { date: '2026-12-08', rub_uzs: 145.69 }, { date: '2026-12-10', rub_uzs: 146.96 },
-  { date: '2026-12-11', rub_uzs: 147.47 }, { date: '2026-12-12', rub_uzs: 147.08 },
-  { date: '2026-12-13', rub_uzs: 147.22 },
+  { date: '2026-12-01', rub_uzs: 146.16 }, { date: '2026-12-02', rub_uzs: 145.12 },
+  { date: '2026-12-03', rub_uzs: 145.29 }, { date: '2026-12-04', rub_uzs: 145.76 },
+  { date: '2026-12-05', rub_uzs: 145.55 }, { date: '2026-12-08', rub_uzs: 145.69 },
+  { date: '2026-12-10', rub_uzs: 146.96 }, { date: '2026-12-11', rub_uzs: 147.47 },
+  { date: '2026-12-12', rub_uzs: 147.08 }, { date: '2026-12-13', rub_uzs: 147.22 },
+  { date: '2026-12-15', rub_uzs: 146.69 }, { date: '2026-12-16', rub_uzs: 147.66 },
+  { date: '2026-12-17', rub_uzs: 146.04 }, { date: '2026-12-18', rub_uzs: 145.93 },
+  { date: '2026-12-19', rub_uzs: 145.74 }, { date: '2026-12-22', rub_uzs: 145.39 },
+  { date: '2026-12-23', rub_uzs: 146.08 }, { date: '2026-12-24', rub_uzs: 145.87 },
+  { date: '2026-12-25', rub_uzs: 147.6 },
 ];
