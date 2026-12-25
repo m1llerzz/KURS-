@@ -58,14 +58,14 @@ window.SERVICES = [
     ],
     "fee_fixed": 0,
     "fee_percent": 0,
-    "rate_rub_uzs": 142.0,
+    "rate_rub_uzs": 141.0,
     "limit_per_operation": 100000,
     "delivery_minutes": 60,
     "incoming_fee": 0,
-    "checked_at": "2026-12-24T20:21:24+00:00",
+    "checked_at": "2026-12-25T00:56:03+00:00",
     "verified_by_receipt": false,
     "fee_unknown": false,
-    "nacenka_percent": 3.79,
+    "nacenka_percent": 4.47,
     "url": "https://yubor.ru/",
     "limit_min": 9000,
     "istochnik_uslovij": "yubor.ru, 16.08.2026"
@@ -83,7 +83,7 @@ window.SERVICES = [
     "limit_per_operation": 200000,
     "delivery_minutes": 60,
     "incoming_fee": 0,
-    "checked_at": "2026-12-24T20:21:24+00:00",
+    "checked_at": "2026-12-25T00:56:03+00:00",
     "verified_by_receipt": false,
     "fee_unknown": false,
     "nacenka_percent": 3.79,
@@ -130,7 +130,7 @@ window.KURSY_ZAPAS = {"usd_uzs": 12106.23, "rub_uzs": 147.6, "date": "2026-12-25
  * главная ценность приложения, и терять его при сбое сети нельзя.
  */
 window.HISTORY_ZAPAS = [
-  { date: '2026-12-01', rub_uzs: 146.16 }, { date: '2026-12-02', rub_uzs: 145.12 },
+  { date: '2026-11-26', rub_uzs: 145.41 }, { date: '2026-12-02', rub_uzs: 145.12 },
   { date: '2026-12-03', rub_uzs: 145.29 }, { date: '2026-12-04', rub_uzs: 145.76 },
   { date: '2026-12-05', rub_uzs: 145.55 }, { date: '2026-12-08', rub_uzs: 145.69 },
   { date: '2026-12-10', rub_uzs: 146.96 }, { date: '2026-12-11', rub_uzs: 147.47 },
